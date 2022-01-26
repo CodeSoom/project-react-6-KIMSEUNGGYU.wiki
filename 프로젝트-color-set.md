@@ -4,7 +4,7 @@
 
 프로젝트의 통일성을 위해 color set의 정의가 필요하다고 판단해 color 의 내용을 정리한다.
 
-### color set
+### service color set
 - main color: #1890FF
 - hover color: #40a9ff
 - active color: #096dd9
