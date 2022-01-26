@@ -9,6 +9,10 @@
 - hover color: #40a9ff
 - active color: #096dd9
 
+### font-color
+- 어떻게 적용할지 고민 중  
+https://ant.design/docs/spec/font#Font-Color
+
 **참고**
 - [Palette Generation Tool](https://ant.design/docs/spec/colors#Palette-Generation-Tool) 
 - [User action 별 color 참고](https://ant.design/docs/spec/colors#Product-level-Color-System)
