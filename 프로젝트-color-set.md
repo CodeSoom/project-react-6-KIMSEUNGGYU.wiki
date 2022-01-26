@@ -10,5 +10,5 @@
 - active color: #096dd9
 
 **참고**
-- [Palette color](https://ant.design/docs/spec/colors#Palette-Generation-Tool) 
-- [action 별 color 참고](https://ant.design/docs/spec/colors#Product-level-Color-System)
+- [Palette Generation Tool](https://ant.design/docs/spec/colors#Palette-Generation-Tool) 
+- [User action 별 color 참고](https://ant.design/docs/spec/colors#Product-level-Color-System)
